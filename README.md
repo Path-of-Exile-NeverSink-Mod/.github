@@ -21,7 +21,6 @@
 1. Click the installation button above.
 2. Download the archive to your Windows computer.
 3. Extract the archive using the password **gitnova**.
-4. Copy the `.filter` file into your Path of Exile 2 filters folder, then select it in the game's settings.
 
 ---
 
